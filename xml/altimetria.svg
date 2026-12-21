@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="400" viewBox="0 0 900 400">
+  <polyline points="70.0,310.0 70.0,295.5 106.0,294.5 133.3,280.0 192.4,149.1 221.5,227.3 279.7,221.8 356.9,120.0 448.4,153.6 534.8,260.0 596.2,290.0 623.0,288.2 704.8,262.7 733.4,20.0 860.0,300.9 860.0,310.0" stroke="red" strokeWith="3" fill="#ff9999" />
+  <line x1="70.0" y1="310.0" x2="860.0" y2="310.0" stroke="black" strokeWith="2" />
+  <line x1="70.0" y1="219.1" x2="860.0" y2="219.1" stroke="lightgray" strokeWith="1" />
+  <text x="62.0" y="219.1" fontFamily="Verdana" fontSize="12" style="text-anchor:end">100 m</text>
+  <line x1="70.0" y1="128.2" x2="860.0" y2="128.2" stroke="lightgray" strokeWith="1" />
+  <text x="62.0" y="128.2" fontFamily="Verdana" fontSize="12" style="text-anchor:end">200 m</text>
+  <line x1="70.0" y1="37.3" x2="860.0" y2="37.3" stroke="lightgray" strokeWith="1" />
+  <text x="62.0" y="37.3" fontFamily="Verdana" fontSize="12" style="text-anchor:end">300 m</text>
+  <circle cx="70.0" cy="295.5" r="4" fill="red" />
+  <text x="74.0" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Pucol / 0.0 km</text>
+  <circle cx="106.0" cy="294.5" r="4" fill="red" />
+  <text x="110.0" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Meliana / 7.8 km</text>
+  <circle cx="133.3" cy="280.0" r="4" fill="red" />
+  <text x="137.3" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Moncada / 13.7 km</text>
+  <circle cx="192.4" cy="149.1" r="4" fill="red" />
+  <text x="196.4" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Nàquera / 26.5 km</text>
+  <circle cx="221.5" cy="227.3" r="4" fill="red" />
+  <text x="225.5" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Bétera / 32.8 km</text>
+  <circle cx="279.7" cy="221.8" r="4" fill="red" />
+  <text x="283.7" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Riba-roja de Túria / 45.4 km</text>
+  <circle cx="356.9" cy="120.0" r="4" fill="red" />
+  <text x="360.9" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Cheste / 62.1 km</text>
+  <circle cx="448.4" cy="153.6" r="4" fill="red" />
+  <text x="452.4" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Montserrat / 81.9 km</text>
+  <circle cx="534.8" cy="260.0" r="4" fill="red" />
+  <text x="538.8" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Carlet / 100.6 km</text>
+  <circle cx="596.2" cy="290.0" r="4" fill="red" />
+  <text x="600.2" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Algemesí / 113.9 km</text>
+  <circle cx="623.0" cy="288.2" r="4" fill="red" />
+  <text x="627.0" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Alzira / 119.7 km</text>
+  <circle cx="704.8" cy="262.7" r="4" fill="red" />
+  <text x="708.8" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Sprint / 137.4 km</text>
+  <circle cx="733.4" cy="20.0" r="4" fill="red" />
+  <text x="737.4" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Puerto de Barx / 143.6 km</text>
+  <circle cx="860.0" cy="300.9" r="4" fill="red" />
+  <text x="864.0" y="306.0" fontFamily="Verdana" fontSize="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Xeraco / 171.0 km</text>
+  <text x="70.0" y="15" fontFamily="Verdana" fontSize="16" style="none">Pucol a Xeraco</text>
+</svg>

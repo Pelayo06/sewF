@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT etapa (nombre, numero, longitud_km, fecha, tiempo, velocidad,desnivel,lugar_inicio,lugar_final,tipo,referencias,fotos,videos,sonidos,coordenada_salida,coordenada_meta,hitos,puntos,primeros_etapa,primeros_general,primeros_equipo)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud_km (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT velocidad (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT lugar_inicio (#PCDATA)>
+<!ELEMENT lugar_final (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT fotos (foto+)>
+<!ELEMENT foto (#PCDATA)>
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT sonidos (sonido+)>
+<!ELEMENT sonido (#PCDATA)>
+<!ELEMENT coordenada_salida (coordenada)>
+<!ELEMENT coordenada (longitud,latitud,altitud)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ELEMENT coordenada_meta (coordenada)>
+<!ELEMENT hitos (puerto_montaña|sprint_intermedio|sprint_bonificado)+>
+<!ELEMENT puerto_montaña (nombre?,coordenada,distancia)>
+<!ELEMENT sprint_intermedio (coordenada,distancia)>
+<!ELEMENT sprint_bonificado (coordenada,distancia)>
+<!ELEMENT distancia (#PCDATA)>
+<!ELEMENT puntos (punto+)>
+<!ELEMENT punto (nombre?,coordenada,distancia)>
+<!ELEMENT primeros_etapa (ciclista+)>
+<!ELEMENT ciclista (nombre,diferencia?)>
+<!ELEMENT primeros_general (ciclista+)>
+<!ELEMENT primeros_equipo (equipo+)>
+<!ELEMENT equipo (nombre,diferencia?)>
+<!ELEMENT diferencia (#PCDATA)>
+<!ATTLIST longitud_km 
+	unidades CDATA #REQUIRED>
+<!ATTLIST velocidad 
+	unidades CDATA #REQUIRED>
+<!ATTLIST desnivel
+	unidades CDATA #REQUIRED>
+<!ATTLIST longitud 
+	unidades CDATA #REQUIRED>
+<!ATTLIST latitud 
+	unidades CDATA #REQUIRED>
+<!ATTLIST altitud 
+	unidades CDATA #REQUIRED>
+<!ATTLIST distancia 
+	unidades CDATA #REQUIRED>
+<!ATTLIST puerto_montaña 
+    categoria (especial|primera|segunda|tercera|bonificado) #REQUIRED>   

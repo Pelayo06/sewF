@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Pucol a Xeraco</nombre>
+    <numero>8</numero>
+    <longitud_km unidades="km">171</longitud_km>
+    <fecha>2026-08-29</fecha>
+    <tiempo>PT3H47M6S</tiempo>
+    <velocidad unidades="km/h">45.178</velocidad>
+    <desnivel unidades="m">1281</desnivel>
+    <lugar_inicio>Pucol</lugar_inicio>
+    <lugar_final>Xeraco</lugar_final>
+    <tipo>llana</tipo>
+    <referencias>
+        <referencia>libro-de-ruta-interactico-lv26.pdf</referencia>
+        <referencia>https://www.lavuelta.es/es</referencia>
+        <referencia>https://cyclingoo.com/es/stage/vuelta-a-espana-2026-stage-8/2117</referencia>
+    </referencias>
+    <fotos>
+        <foto>multimedia/Imagen1.jpg</foto>
+        <foto>multimedia/Imagen2.jpg</foto>
+        <foto>multimedia/Imagen3.jpg</foto>
+    </fotos>
+    <videos>
+        <video>multimedia/Video1.mp4</video>
+        <video>multimedia/Video2.mp4</video>
+    </videos>
+    <sonidos>
+        <sonido>multimedia/podcast.mp3</sonido>
+    </sonidos>
+    <coordenada_salida>
+        <coordenada>
+            <longitud unidades="grados">-0.267833</longitud>
+            <latitud unidades="grados"> 39.607583</latitud>
+            <altitud unidades="metros">16</altitud>
+        </coordenada>
+    </coordenada_salida>
+    <coordenada_meta>
+        <coordenada>
+            <longitud unidades="grados">-0.2139</longitud>
+            <latitud unidades="grados">39.0319</latitud>
+            <altitud unidades="metros">10</altitud>
+        </coordenada>
+    </coordenada_meta>
+    <hitos>
+        <puerto_montaña categoria="tercera">
+            <nombre>Puerto de Barx</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.3017</longitud>
+                <latitud unidades="grados">39.0144</latitud>
+                <altitud unidades="metros">319</altitud>
+            </coordenada>
+            <distancia unidades="km">143.6</distancia>
+            </puerto_montaña>
+            <sprint_intermedio>
+            <coordenada>
+                <longitud unidades="grados">-0.3169</longitud>
+                <latitud unidades="grados">39.0281</latitud>
+                <altitud unidades="metros">52</altitud>
+            </coordenada>
+            <distancia unidades="km">137.4</distancia>
+            </sprint_intermedio>
+    </hitos>
+    <puntos>
+        <punto>
+            <nombre>Meliana</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.3519</longitud>
+                <latitud unidades="grados">39.5136</latitud>
+                <altitud unidades="metros">17</altitud>
+            </coordenada>
+            <distancia unidades="km">7.8</distancia>
+            </punto>
+            <punto>
+            <nombre>Moncada</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.3961</longitud>
+                <latitud unidades="grados">39.5456</latitud>
+                <altitud unidades="metros">33</altitud>
+            </coordenada>
+            <distancia unidades="km">13.7</distancia>
+            </punto>
+            <punto>
+            <nombre>Nàquera</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.4183</longitud>
+                <latitud unidades="grados">39.6683</latitud>
+                <altitud unidades="metros">177</altitud>
+            </coordenada>
+            <distancia unidades="km">26.5</distancia>
+            </punto>
+            <punto>
+            <nombre>Bétera</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.4617</longitud>
+                <latitud unidades="grados">39.5917</latitud>
+                <altitud unidades="metros">91</altitud>
+            </coordenada>
+            <distancia unidades="km">32.8</distancia>
+            </punto>
+            <punto>
+            <nombre>Riba-roja de Túria</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.5667</longitud>
+                <latitud unidades="grados">39.5333</latitud>
+                <altitud unidades="metros">97</altitud>
+            </coordenada>
+            <distancia unidades="km">45.4</distancia>
+            </punto>
+            <punto>
+            <nombre>Cheste</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.6833</longitud>
+                <latitud unidades="grados">39.4917</latitud>
+                <altitud unidades="metros">209</altitud>
+            </coordenada>
+            <distancia unidades="km">62.1</distancia>
+            </punto>
+            <punto>
+            <nombre>Montserrat</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.6067</longitud>
+                <latitud unidades="grados">39.4267</latitud>
+                <altitud unidades="metros">172</altitud>
+            </coordenada>
+            <distancia unidades="km">81.9</distancia>
+            </punto>
+            <punto>
+            <nombre>Carlet</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.5217</longitud>
+                <latitud unidades="grados">39.2267</latitud>
+                <altitud unidades="metros">55</altitud>
+            </coordenada>
+            <distancia unidades="km">100.6</distancia>
+            </punto>
+            <punto>
+            <nombre>Algemesí</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.435</longitud>
+                <latitud unidades="grados">39.19</latitud>
+                <altitud unidades="metros">22</altitud>
+            </coordenada>
+            <distancia unidades="km">113.9</distancia>
+            </punto>
+            <punto>
+            <nombre>Alzira</nombre>
+            <coordenada>
+                <longitud unidades="grados">-0.435</longitud>
+                <latitud unidades="grados">39.15</latitud>
+                <altitud unidades="metros">24</altitud>
+            </coordenada>
+            <distancia unidades="km">119.7</distancia>
+            </punto>
+    </puntos>
+    <primeros_etapa>
+        <ciclista>
+            <nombre>Bryan Coquard</nombre>
+        </ciclista>
+        <ciclista>
+            <nombre>Mads Pedersen</nombre>
+            <diferencia>PT0S</diferencia>
+        </ciclista>
+        <ciclista>
+            <nombre>Jordi Meeus</nombre>
+            <diferencia>PT0S</diferencia>
+        </ciclista>
+    </primeros_etapa>
+    <primeros_general>
+        <ciclista>
+            <nombre>Enric Mas</nombre>
+        </ciclista>
+        <ciclista>
+            <nombre>Felix Gall</nombre>
+            <diferencia>PT1M11S</diferencia>
+        </ciclista>
+        <ciclista>
+            <nombre>Primož Roglič</nombre>
+            <diferencia>PT1M11S</diferencia>
+        </ciclista>
+    </primeros_general>
+    <primeros_equipo>
+        <equipo>
+            <nombre>UAE Emirates-XRG</nombre>
+        </equipo>
+        <equipo>
+            <nombre>Decathlon-CMA CGM</nombre>
+            <diferencia>PT7H23M2S</diferencia>
+        </equipo>
+        <equipo>
+            <nombre>Visma-Lease a Bike</nombre>
+            <diferencia>PT7H42M55S</diferencia>
+        </equipo>
+  </primeros_equipo>
+</etapa>
