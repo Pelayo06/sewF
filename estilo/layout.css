@@ -1,0 +1,229 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Pelayo García Díaz                 */
+/*  Correo electrónico (uniovi): uo306733@uniovi.es         */
+/*  Grupo de laboratorio: L.7                */
+/* ***************************************/
+
+/* Especificidad: 001 */
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+}
+
+/* Especificidad: 001 */
+search {
+    border: 1px solid #666;
+}
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+}
+
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 002 */
+section:has(video) {
+    gap: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Especificidad: 002 */
+section:has(> article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 012 */
+body > nav[aria-label="migas"] {
+    grid-area: migas;
+}
+
+/* Especificidad: 003 */
+section:has(> article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 103 */
+main > section > div#mapa {
+    width: 100%;
+    height: 400px;
+}
+
+/* Especificidad: 003 */
+article h2 + img {
+    width: 640px;
+    height: 480px;
+}
+
+/* Adaptabilidad para tabletas */
+
+
+@media screen and (max-width: 1024px) {
+    /* Especificidad: 002 */
+    section:has(> article) {
+        grid-template-columns: repeat(2, 1fr);/*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Especificidad: 001 */
+    header, div:has(search)  {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+   /* Especificidad: 012 */
+    body > nav[aria-label="migas"] {
+        display: none;
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 1em;
+    }
+}
+
+/* Adaptabilidad para dispositivos móviles */
+
+
+@media screen and (max-width: 768px) {
+    /* Especificidad: 002 */
+    section:has(> article) {
+        grid-template-columns: 1fr;/*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 1em;
+    }
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 80vw; /* ADVERTENCIA: redefinición del ancho original de 640px */
+        height: 60vw; /* ADVERTENCIA: redefinición de la altura original de 480px */
+    }
+
+    /* Especificidad: 103 */
+    main > section > div#mapa {
+        width: 100%;
+        height: 350px;/* ADVERTENCIA: redefinición de la altura original de 400px */
+    }
+
+    /* Especificidad: 001, 002 */
+    header, div:has(search) {
+        flex-direction: column;
+    }
+}
+
+/* Especificidad: 012 */
+main > section.noticias {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+/* Especificidad: 013 */
+main > section.noticias > article {
+    width: 100%;
+}
+
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    justify-self: end;
+}
+
+
+
+
+

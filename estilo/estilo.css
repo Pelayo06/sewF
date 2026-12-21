@@ -1,0 +1,128 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Pelayo García Díaz                 */
+/*  Correo electrónico (uniovi): uo306733@uniovi.es         */
+/*  Grupo de laboratorio: L.7                */
+/* ***************************************/
+
+
+/* ***************************************/
+/*             GAMA CROMÁTICA            */
+/* ***************************************/
+
+/*
+Color principal: #4B1235 (granate oscuro)
+    Contraste de 14.61:1 con blanco. Cumple AAA.
+
+Color secundario: #173B24 (verde bosque)
+    Contraste de 12.44:1 con blanco. Cumple AAA.
+
+Color negro: #000000
+Color blanco: #FFFFFF
+
+Contraste entre negro y blanco: 21:1. Cumple AAA.
+
+Combinaciones utilizadas en el proyecto:
+    Blanco sobre principal: 14.61:1. Cumple AAA.
+    Principal sobre blanco: 14.61:1. Cumple AAA.
+    Secundario sobre blanco: 12.44:1. Cumple AAA.
+    Negro sobre blanco: 21:1. Cumple AAA.
+
+Todas las combinaciones de texto y fondo utilizadas
+cumplen el nivel AAA de las WCAG.
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #4B1235;
+    --color-secundario: #173B24;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+
+/* Especificidad: 001 */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001 */
+header {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 012 */
+header a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Especificidad: 012 */
+footer a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Especificidad: 001 */
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 002,002*/
+header a,footer a {
+    color: var(--color-blanco);/*ADVERTENCIA:color-principal de fondo heredado de header y footer*/
+    text-decoration-line: none;
+}
+
+/* Especificidad: 013 */
+body > nav[aria-label="migas"] > ol {
+    list-style: none;
+    font-size: 0.9em;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+body > nav[aria-label="migas"] > ol > li {
+    display: inline;
+}
+
+/* Especificidad: 024 */
+body > nav[aria-label="migas"] > ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
+}
+
+
+
+
+
+
+
+
