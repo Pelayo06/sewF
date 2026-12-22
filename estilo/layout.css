@@ -26,7 +26,19 @@ body {
 /* Especificidad: 001 */
 search {
     border: 1px solid #666;
+    padding: 0.5em;
 }
+
+/* Especificidad: 012 */
+search > input[type="search"] {
+    padding: 0.5em;
+}
+
+/* Especificidad: 003 */
+div:has(search) > a {
+    padding: 0.5em;
+}
+
 /* Especificidad: 001 */
 header {
     grid-area: cabecera;
@@ -115,12 +127,6 @@ main > section > div#mapa {
     height: 400px;
 }
 
-/* Especificidad: 003 */
-article h2 + img {
-    width: 640px;
-    height: 480px;
-}
-
 /* Adaptabilidad para tabletas */
 
 
@@ -188,8 +194,8 @@ article h2 + img {
 
     /* Especificidad: 003 */
     article h2 + img {
-        width: 80vw; /* ADVERTENCIA: redefinición del ancho original de 640px */
-        height: 60vw; /* ADVERTENCIA: redefinición de la altura original de 480px */
+        width: 100%;
+        height: auto;
     }
 
     /* Especificidad: 103 */
@@ -221,6 +227,8 @@ div:has(search) {
     grid-area: herramientas;
     display: flex;
     justify-self: end;
+    gap: 1em;
+    align-items: center;
 }
 
 
